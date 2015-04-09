@@ -43,9 +43,6 @@ Welcome to the DUTIL_FORCONT wiki!
 * Stop:
 
 ```/apps/tomcat/bin/shutdown.sh ```
-* Log:
-
-```tail -f /apps/tomcat/logs/catalina.out```
 
 ### Apache
 en mode root
@@ -61,9 +58,6 @@ en mode root
 * Reload:
 
 ```service apache2 reload ```
-* Log:
-
-```/var/log/apache2/*.log ```
 
 ### Base de données
 Pour modifier la base de données liée à l'application, il faut éditer le fichier de configuration _jtf.properties_
@@ -77,7 +71,23 @@ Pour modifier la base de données liée à l'application, il faut éditer le fic
 Note: pour utiliser la base distante, il est nécessaire d'ouvrir un tunnel vers le serveur distant.
 
 ``` ssh -N -L 3307:127.0.0.1:3306 -i bitnami-hosting.pem bitnami@dutil1.bitnamiapp.com ```
-## Structure des dossiers
+
+## LOG
+* Tomcat:
+
+Dans le dossier ``` /apps/tomcat/logs ```
+
+```tail -f /apps/tomcat/logs/catalina.out```
+
+* Apache:
+
+Dans le dossier ``` /var/log/apache2 ```
+
+* Ksup:
+
+Dans le dossier ``` /apps/ksup/WEB-INF/logs ```
+
+## SSH
 
 # Conception
 
