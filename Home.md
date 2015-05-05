@@ -69,6 +69,7 @@ Pour modifier la base de données liée à l'application, il faut éditer le fic
 ``` datastore.default.url=jdbc:mysql://127.0.0.1:3307/KSUP_DEMO_BITNAMI?useUnicode=true&characterEncoding=UTF-8 ```
 
 Note: pour utiliser la base distante, il est nécessaire d'ouvrir un tunnel vers le serveur distant.
+``` cd /apps/ssh/ ```
 
 ``` ssh -N -L 3307:127.0.0.1:3306 -i bitnami-hosting.pem bitnami@dutil1.bitnamiapp.com ```
 
