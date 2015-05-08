@@ -60,7 +60,7 @@ en mode root
 ```service apache2 reload ```
 
 ### Base de données
-Pour modifier la base de données liée à l'application, il faut éditer le fichier de configuration _jtf.properties_
+Pour modifier la base de données liée à l'application, il faut éditer le fichier de configuration _jtf.properties_ disponible sous ksup/webinf/classes
 * Pour utiliser la base locale:
 
 ``` datastore.default.url=jdbc:mysql://localhost/KPORTAL_62?useUnicode=true&characterEncoding=UTF-8 ```
